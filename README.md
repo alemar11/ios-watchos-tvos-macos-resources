@@ -111,6 +111,7 @@ Last availability audit: **2026-10-04**. See [audit results and exceptions](docs
 - [Swift-Radio-Pro](https://github.com/swiftcodex/Swift-Radio-Pro) - Swift Radio is an open source radio station app with robust and professional features.
 - [SwiftHN](https://github.com/Dimillian/SwiftHN) - A Hacker News reader in Swift.
 - [tic-tac-toe](https://github.com/eleev/tic-tac-toe) - 🕹 iOS game - classic Tic Tac Toe with AI and state machines \[Swift + SpriteKit + GameplayKit\]. `iOS`
+- [TidyByte](https://github.com/YORDINDIA/tidybyte) - Photo and storage cleaner for iPhone, iPad and Mac with a macOS system monitor. `iOS` `macOS` `SwiftUI`
 - [Tiktok-Clone](https://github.com/dks333/Tiktok-Clone) - iOS Tiktok Clone built with Swift. `Archived`
 - [TriangleDraw](https://github.com/triangledraw/TriangleDraw-iOS) - TriangleDraw is brilliant for sketching logos. You can quickly create designs that can be used for branding on letterheads or on your website. `iOS` `Archived`
 - [Tropos](https://github.com/thoughtbot/Tropos) - Weather and Forecasts for Humans. `iOS`
